@@ -1,0 +1,12 @@
+# Node modules
+node_modules/
+
+# Bun lockfile
+bun.lock
+
+# Build/artifacts
+dist/
+
+# Environment
+.env
+.env.local
